@@ -150,3 +150,7 @@ Use `latest.pt` to resume an interrupted local run, `best.pt` for minimum valida
 The implementation follows the encoder–decoder architecture of [Vaswani et al., 2017](https://arxiv.org/abs/1706.03762). The parallel data comes from [Kunchukuttan, Mehta and Bhattacharyya, 2018](https://aclanthology.org/L18-1548/). The repository contains the trained model and aggregate results. Obtain the corpus from [CFILT](https://huggingface.co/datasets/cfilt/iitb-english-hindi) and review its terms for your use.
 
 Inference file SHA-256: `358a847fd09dcccc016e28e8782f5fd7154df59ff8944b44860c672f4d08078f`.
+
+## License
+
+The [MIT license](LICENSE) applies only to Dhiraj Bhosale’s original source code. It excludes the trained model, tokenizers, datasets, results and third-party material. See the [IITB corpus page](https://huggingface.co/datasets/cfilt/iitb-english-hindi) for the data source.
