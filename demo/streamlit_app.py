@@ -7,11 +7,11 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from utils import DEFAULT_MODEL, generate, open_model
 
-st.set_page_config(page_title="English to Hindi on a 4 GB GPU", page_icon="🌐")
-st.title("English to Hindi on a 4 GB GPU")
+st.set_page_config(page_title="English-to-Hindi Transformer", page_icon="🌐")
+st.title("English-to-Hindi Transformer")
 st.markdown(
-    "A **19.7M-parameter** encoder-decoder Transformer trained from scratch on a laptop "
-    "RTX 2050 with 4 GB VRAM, on 1,384,868 cleaned IIT Bombay English-Hindi pairs. "
+    "A **19.7M-parameter** encoder-decoder Transformer trained from scratch on "
+    "1,384,868 cleaned IIT Bombay English-Hindi pairs. "
     "Test **BLEU 11.95**, **chrF 37.44** on all 2,507 official test pairs (greedy decoding). "
     "Expect honest errors: names, dates and quantities deserve a human check. "
     "[Code, weights, training logs and evaluation](https://github.com/dhiraj-satish-bhosale/en-hi-transformer)"
