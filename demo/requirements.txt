@@ -1,0 +1,4 @@
+torch==2.7.1
+tokenizers==0.22.2
+numpy>=1.26
+streamlit>=1.40
