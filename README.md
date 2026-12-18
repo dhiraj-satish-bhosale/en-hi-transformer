@@ -17,8 +17,8 @@ Use Python 3.11 and Git. The [82 MB model file](weights/iitb-en-hi.pt) includes 
 **1. Clone the repository and create a virtual environment.**
 
 ```bash
-git clone https://github.com/dhiraj-satish-bhosale/iitb-en-hi-transformer.git
-cd iitb-en-hi-transformer
+git clone https://github.com/dhiraj-satish-bhosale/en-hi-transformer.git
+cd en-hi-transformer
 python -m venv .venv
 ```
 
