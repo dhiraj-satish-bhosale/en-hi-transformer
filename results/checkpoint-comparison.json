@@ -1,0 +1,27 @@
+{
+  "sentences": 520,
+  "changed": 452,
+  "seed": 42,
+  "resamples": 2000,
+  "sacrebleu": "2.6.0",
+  "bleu": {
+    "earlier": 11.41167176170764,
+    "later": 11.55797223964083,
+    "change": 0.14630047793319,
+    "percentile_95": [
+      -0.4002559399783244,
+      0.6584069882852827
+    ],
+    "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0"
+  },
+  "chrf": {
+    "earlier": 37.5546354007695,
+    "later": 38.397697107383394,
+    "change": 0.843061706613895,
+    "percentile_95": [
+      0.378331027260875,
+      1.2894866671509437
+    ],
+    "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+  }
+}

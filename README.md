@@ -1,6 +1,6 @@
 # English-to-Hindi Transformer
 
-**[Translate a sentence in your browser](https://en-hi-transformer.streamlit.app/)** · [Hugging Face Space](https://huggingface.co/spaces/dhirajbhosale/en-hi-transformer) · [Download code and weights](https://github.com/dhiraj-satish-bhosale/en-hi-transformer/archive/refs/heads/main.zip)
+**[Translate a sentence in your browser](https://en-hi-transformer.streamlit.app/)** · [Hugging Face Space](https://huggingface.co/spaces/dhirajbhosale/en-hi-transformer) · [Model card and weights](https://huggingface.co/dhirajbhosale/en-hi-transformer) · [Download code and weights](https://github.com/dhiraj-satish-bhosale/en-hi-transformer/archive/refs/heads/main.zip)
 
 A 19.7M-parameter encoder–decoder Transformer trained from scratch on the IIT Bombay English–Hindi parallel corpus. This repository includes the PyTorch implementation, a trained model, both tokenizers and the full training log.
 
@@ -60,12 +60,14 @@ If a translation changes the meaning, [share a minimal example](https://github.c
 
 ## Results
 
-I selected the checkpoint with the highest recorded greedy validation BLEU before evaluating the test split. The released model comes from **epoch 8, update 173,045**. The lowest validation loss came 19,455 updates later. Those criteria picked different checkpoints.
+I selected **epoch 8, update 173,045** before evaluating the test split. It had the highest greedy validation BLEU recorded during training. The lowest validation loss came 19,455 updates later.
 
 | Split | Pairs | BLEU ↑ | chrF ↑ |
 | --- | ---: | ---: | ---: |
 | Validation, selected checkpoint | 520 | 11.41 | 37.55 |
 | Test, selected checkpoint | 2,507 | 11.95 | 37.44 |
+
+In a [follow-up comparison](results/research-note.md), the later checkpoint changed 452 of 520 validation translations. Its BLEU gain was small (+0.15, 95% paired bootstrap interval −0.40 to +0.66). The released weights and test scores are unchanged.
 
 ![Training and validation loss across 198,000 updates, with a close-up of the final 48,000 updates](results/loss.png)
 
