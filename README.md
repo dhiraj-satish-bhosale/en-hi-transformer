@@ -1,12 +1,12 @@
-# English to Hindi on a 4 GB GPU
+# English-to-Hindi Transformer
 
-I trained a 19.7M-parameter encoder–decoder Transformer from scratch on a laptop RTX 2050. The question was how much translation quality I could get from the IIT Bombay parallel corpus with 4 GB of VRAM. This repository includes the PyTorch implementation, a trained model, both tokenizers and the full training log.
+A 19.7M-parameter encoder–decoder Transformer trained from scratch on the IIT Bombay English–Hindi parallel corpus. This repository includes the PyTorch implementation, a trained model, both tokenizers and the full training log.
 
-| IITB test BLEU | IITB test chrF | Training pairs | Peak allocation logged |
-| ---: | ---: | ---: | ---: |
-| **11.95** | **37.44** | 1,384,868 | 1.52 GiB |
+| IITB test BLEU | IITB test chrF | Training pairs |
+| ---: | ---: | ---: |
+| **11.95** | **37.44** | 1,384,868 |
 
-Scores use greedy decoding on all 2,507 official test pairs. Memory is PyTorch's peak allocated GPU memory at logging time. Driver and allocator overhead are excluded.
+Scores use greedy decoding on all 2,507 official test pairs.
 
 [Run the model](#run-the-model) · [Results](#results) · [Reproduce the evaluation](#reproduce-the-evaluation) · [Train from scratch](#train-from-scratch)
 
@@ -101,7 +101,7 @@ To rerun validation, use `python evaluate.py --split validation --beam-size 1`. 
 
 ## Train from scratch
 
-The original run used Windows, Python 3.11, PyTorch 2.7.1 with CUDA 11.8, an RTX 2050 with 4 GB VRAM and 8 GB system RAM. For GPU training, install the compatible CUDA build of PyTorch 2.7.1 before the other dependencies. Check that the first command prints `True`.
+The original run used Windows, Python 3.11 and PyTorch 2.7.1 with CUDA 11.8. For GPU training, install the compatible CUDA build of PyTorch 2.7.1 before the other dependencies. Check that the first command prints `True`.
 
 ```bash
 python -c "import torch; print(torch.cuda.is_available())"
