@@ -1,0 +1,10 @@
+# Reuse the installed CUDA-enabled PyTorch build.
+torch==2.7.1
+datasets==5.0.1
+tokenizers==0.22.2
+numpy>=1.26
+matplotlib>=3.8
+tqdm>=4.66
+tensorboard==2.22.0
+protobuf>=6.33.6,<7
+sacrebleu==2.6.0

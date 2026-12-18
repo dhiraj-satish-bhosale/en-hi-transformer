@@ -1,0 +1,18 @@
+{
+  "dataset": "cfilt/iitb-english-hindi",
+  "max_len": 128,
+  "vocab": 16000,
+  "validation": 520,
+  "test": 2507,
+  "counts": {
+    "malformed": 4969,
+    "duplicate": 235526,
+    "script": 17759,
+    "length_ratio": 2185,
+    "empty": 6102,
+    "oversize": 15,
+    "kept": 1384868,
+    "too_long": 7659
+  },
+  "fingerprint": "cb96090ffa4a2c36d7d64e5c8b8b9424178db5c263d8e064e32ed8b98d19a17d"
+}
