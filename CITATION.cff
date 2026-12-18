@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this model or implementation, please cite this repository and the IIT Bombay English-Hindi corpus."
-title: "English to Hindi on a 4 GB GPU"
+title: "English-to-Hindi Transformer"
 authors:
   - given-names: Dhiraj
     family-names: Bhosale
-repository-code: "https://github.com/dhiraj-satish-bhosale/iitb-en-hi-transformer"
+repository-code: "https://github.com/dhiraj-satish-bhosale/en-hi-transformer"
 type: software
 keywords:
   - machine translation

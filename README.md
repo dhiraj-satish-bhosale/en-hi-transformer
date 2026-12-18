@@ -1,5 +1,7 @@
 # English-to-Hindi Transformer
 
+**[Translate a sentence in your browser](https://en-hi-transformer.streamlit.app/)** · [Hugging Face Space](https://huggingface.co/spaces/dhirajbhosale/en-hi-transformer) · [Download code and weights](https://github.com/dhiraj-satish-bhosale/en-hi-transformer/archive/refs/heads/main.zip)
+
 A 19.7M-parameter encoder–decoder Transformer trained from scratch on the IIT Bombay English–Hindi parallel corpus. This repository includes the PyTorch implementation, a trained model, both tokenizers and the full training log.
 
 | IITB test BLEU | IITB test chrF | Training pairs |
@@ -11,6 +13,8 @@ Scores use greedy decoding on all 2,507 official test pairs.
 [Run the model](#run-the-model) · [Results](#results) · [Reproduce the evaluation](#reproduce-the-evaluation) · [Train from scratch](#train-from-scratch)
 
 ## Run the model
+
+For a quick test, open [Streamlit](https://en-hi-transformer.streamlit.app/) and compare “He attended the meeting.” with “He did not attend the meeting.” Does the Hindi keep the negation? The app defaults to beam width 4. Set it to 1 to use the decoding method behind the test scores.
 
 Use Python 3.11 and Git. The [82 MB model file](weights/iitb-en-hi.pt) includes both tokenizers. A CPU is enough for inference. The first translation needs no dataset download.
 
@@ -51,6 +55,8 @@ I ran these prompts with the bundled weights and the default beam width. The Hin
 | The train arrived two hours late. | रेल दो घंटे बाद पहुंच गया। |
 
 The model kept the negation in the meeting example. It also turned *Monday* into a rough transliteration instead of सोमवार. In the train example, दो घंटे बाद means “two hours later”, which loses the fact that the train was late. Names, dates, quantities and fluent-looking paraphrases deserve a human check.
+
+If a translation changes the meaning, [share a minimal example](https://github.com/dhiraj-satish-bhosale/en-hi-transformer/issues/new) with the English input, beam width, prediction and suggested Hindi. Use a made-up sentence and leave out personal information.
 
 ## Results
 
